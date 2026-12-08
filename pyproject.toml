@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentprofile"
+version = "0.1.0"
+description = "One-command profile switcher for AI coding agent and MCP configs (.mcp.json, Claude Desktop, Cursor, Codex)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "rfc1180", email = "249310609+rfc1180@users.noreply.github.com"},
+]
+keywords = ["mcp", "claude", "cursor", "codex", "ai-agents", "profiles", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+agentprofile = "agentprofile.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
