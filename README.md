@@ -1,5 +1,8 @@
 # agentprofile
 
+[![CI](https://github.com/rfc1180/agentprofile/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/agentprofile/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 One-command profile switcher for AI coding agent and MCP configurations (`.mcp.json`, Claude Desktop, Cursor, Codex) with automatic pre-switch backups, diffs, and plaintext secret warnings.
 
 ## Problem & Solution
@@ -11,6 +14,10 @@ Developers juggle different sets of MCP servers and agent configs across client 
 ## Installation
 
 ```bash
+# Try instantly without installing (requires uv)
+uvx --from git+https://github.com/rfc1180/agentprofile.git agentprofile --help
+
+# Or install permanently
 pip install git+https://github.com/rfc1180/agentprofile.git@v0.1.0
 ```
 
@@ -50,6 +57,11 @@ agentprofile diff work minimal
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
+
+## Related
+
+- [mcplint](https://github.com/rfc1180/mcplint) — MCP config linter & tool token-budget auditor
+- [mcpgate](https://github.com/rfc1180/mcpgate) — security firewall & policy proxy for any MCP server
 
 ## License
 
